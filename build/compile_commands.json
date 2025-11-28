@@ -1,0 +1,20 @@
+[
+{
+  "directory": "E:/2509-CG-Course-Project/2509-CG-Course-Project/build",
+  "command": "C:/MinGW/bin/c++.exe   -g -std=gnu++1z -o CMakeFiles/solar.dir/main.cpp.obj -c E:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/main.cpp",
+  "file": "E:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/main.cpp",
+  "output": "CMakeFiles/solar.dir/main.cpp.obj"
+},
+{
+  "directory": "E:/2509-CG-Course-Project/2509-CG-Course-Project/build",
+  "command": "C:/MinGW/bin/c++.exe   -g -std=gnu++1z -o CMakeFiles/solar.dir/renderer.cpp.obj -c E:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/renderer.cpp",
+  "file": "E:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/renderer.cpp",
+  "output": "CMakeFiles/solar.dir/renderer.cpp.obj"
+},
+{
+  "directory": "E:/2509-CG-Course-Project/2509-CG-Course-Project/build",
+  "command": "C:/MinGW/bin/c++.exe   -g -std=gnu++1z -o CMakeFiles/solar.dir/scene.cpp.obj -c E:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/scene.cpp",
+  "file": "E:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/scene.cpp",
+  "output": "CMakeFiles/solar.dir/scene.cpp.obj"
+}
+]
