@@ -1,0 +1,10 @@
+^E:\2509-CG-COURSE-PROJECT\2509-CG-COURSE-PROJECT\SHADOW\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/2509-CG-Course-Project/2509-CG-Course-Project/shadow -BE:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/build --check-stamp-file E:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

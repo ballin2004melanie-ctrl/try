@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="E:\2509-CG-Course-Project\2509-CG-Course-Project\shadow\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\2509-CG-Course-Project\2509-CG-Course-Project\shadow\renderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\2509-CG-Course-Project\2509-CG-Course-Project\shadow\scene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="E:\2509-CG-Course-Project\2509-CG-Course-Project\shadow\renderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\2509-CG-Course-Project\2509-CG-Course-Project\shadow\scene.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\2509-CG-Course-Project\2509-CG-Course-Project\shadow\vec3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\2509-CG-Course-Project\2509-CG-Course-Project\shadow\stb_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\2509-CG-Course-Project\2509-CG-Course-Project\shadow\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{BBCE0787-AAF6-33C0-9A13-EF7899F13FED}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{59C4626D-1C31-37E7-B551-69CBB53ACAFD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

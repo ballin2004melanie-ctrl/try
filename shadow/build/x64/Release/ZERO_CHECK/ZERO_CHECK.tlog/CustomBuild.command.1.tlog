@@ -1,0 +1,10 @@
+^E:\2509-CG-COURSE-PROJECT\2509-CG-COURSE-PROJECT\SHADOW\BUILD\CMAKEFILES\77D2589F9F112D0FB89F7EDDFD1B3D34\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/2509-CG-Course-Project/2509-CG-Course-Project/shadow -BE:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/2509-CG-Course-Project/2509-CG-Course-Project/shadow/build/GeminiSolarSystem.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
